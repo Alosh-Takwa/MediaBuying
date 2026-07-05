@@ -1,0 +1,6 @@
+{
+  "name": "مساعد الميديا باينغ الإعلاني (Media Buying Assistant)",
+  "description": "أداة ذكية لتخطيط الحملات الإعلانية وتحديد الجمهور المستهدف بدقة وكتابة الكابشن وطرق التواصل والرد على العملاء.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
